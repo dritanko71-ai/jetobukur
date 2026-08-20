@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="JetoBukur — Këshilla për humbje peshe, ushqim të shëndetshëm dhe receta të shijshme për një jetë më të mirë." />
+  <title>JetoBukur ☀️ | Ushqim i shëndetshëm, humbje peshe dhe receta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== Preloader ===== -->
+  <div id="preloader">
+    <div class="loader-ring"></div>
+    <span>Jeto <b>Bukur</b> ☀️</span>
+  </div>
+
+  <!-- ===== Navigation ===== -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="logo">
+        <span class="logo-tile"><i class="fa-solid fa-sun"></i></span>
+        <span class="logo-text">Jeto<span>Bukur</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#hero" class="active"><i class="fa-solid fa-house"></i><span>Më e Reja</span></a>
+        <a href="#humbje-peshe"><i class="fa-solid fa-weight-scale"></i><span>Humbje Peshe</span></a>
+        <a href="#ushqim-i-shendetshem"><i class="fa-solid fa-carrot"></i><span>Ushqim i Shëndetshëm</span></a>
+        <a href="#receta"><i class="fa-solid fa-utensils"></i><span>Receta</span></a>
+        <a href="#ushtrime"><i class="fa-solid fa-dumbbell"></i><span>Ushtrime</span></a>
+        <a href="#jete-e-shendetshme"><i class="fa-solid fa-heart-pulse"></i><span>Jete e Shëndetshme</span></a>
+        <a href="horoskopi.html"><i class="fa-solid fa-star"></i><span>Horoskopi</span></a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#newsletter" class="nav-cta"><i class="fa-solid fa-heart"></i><span>Abonohu</span></a>
+        <button class="hamburger" id="hamburger" aria-label="Menu"><i class="fa-solid fa-bars-staggered"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" id="hero">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="badge"><i class="fa-solid fa-seedling"></i> Jeto më shëndetshëm çdo ditë</span>
+        <h1>Ushqim i shëndetshëm, <span class="grad">humbje peshe</span> dhe receta të shijshme</h1>
+        <p>Këshilla profesionale për humbje peshe, ushqim të shëndetshëm dhe receta të shijshme për një jetë më të mirë.</p>
+        <div class="hero-cta">
+          <a href="#posts" class="btn btn-primary"><i class="fa-solid fa-book-open"></i> Lexo Recetat</a>
+          <a href="#categories" class="btn btn-ghost"><i class="fa-solid fa-compass"></i> Eksploro Seksionet</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>100+</strong><span>Receta të shëndetshme</span></div>
+          <div><strong>50K+</strong><span>Lexues mujorë</span></div>
+          <div><strong>4.9★</strong><span>Vlerësim i lexuesve</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card">
+          <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600&q=80" alt="Vakte e shëndetshme" />
+          <div class="hero-card-info">
+            <span><i class="fa-solid fa-carrot"></i> Receta e ditës</span>
+            <h4>Bowl me perime &amp; proteina</h4>
+            <a href="#posts" class="btn btn-primary btn-sm">Shiko Recetën</a>
+          </div>
+        </div>
+        <div class="float-chip chip-1"><i class="fa-solid fa-heart-pulse"></i> Zemër e shëndetshme</div>
+        <div class="float-chip chip-2"><i class="fa-solid fa-leaf"></i> 100% Natyrale</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Brand strip ===== -->
+  <section class="brands">
+    <div class="container">
+      <p>Kujdesi për trupin dhe mendjen</p>
+      <div class="brand-row">
+        <span><i class="fa-solid fa-apple-whole"></i> Ushqim</span>
+        <span><i class="fa-solid fa-dumbbell"></i> Ushtrime</span>
+        <span><i class="fa-solid fa-moon"></i> Gjumë</span>
+        <span><i class="fa-solid fa-droplet"></i> Hidratim</span>
+        <span><i class="fa-solid fa-brain"></i> Mendje</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Categories ===== -->
+  <section class="categories" id="categories">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Seksione</span>
+        <h2>Eksploro çdo temë që <span class="grad">të intereson</span></h2>
+        <p>Përmbajtje e përditësuar çdo javë nga ekipi redaksional i JetoBukur.</p>
+      </div>
+      <div class="cat-grid">
+        <a href="#posts" class="cat-card" id="humbje-peshe" data-cat="Humbje Peshe">
+          <i class="fa-solid fa-weight-scale"></i>
+          <h4>Humbje Peshe</h4>
+          <p>Strategji të sigurta dhe realiste për të humbur peshë pa rreziqe.</p>
+          <span class="cat-link">Zbulo më shumë <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+        <a href="#posts" class="cat-card" id="ushqim-i-shendetshem" data-cat="Ushqim i Shëndetshëm">
+          <i class="fa-solid fa-carrot"></i>
+          <h4>Ushqim i Shëndetshëm</h4>
+          <p>Udhërrëfyes i thjeshtë për një dietë të ekuilibruar dhe të pasur.</p>
+          <span class="cat-link">Zbulo më shumë <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+        <a href="#posts" class="cat-card" id="receta" data-cat="Receta">
+          <i class="fa-solid fa-utensils"></i>
+          <h4>Receta</h4>
+          <p>Gatë të shijshme dhe të shpejta, të përgatitura me përbërës natyralë.</p>
+          <span class="cat-link">Zbulo më shumë <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+        <a href="#posts" class="cat-card" id="ushtrime" data-cat="Ushtrime">
+          <i class="fa-solid fa-dumbbell"></i>
+          <h4>Ushtrime</h4>
+          <p>Programe efikase për energji, forcë dhe fleksibilitet.</p>
+          <span class="cat-link">Zbulo më shumë <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+        <a href="#posts" class="cat-card" id="jete-e-shendetshme" data-cat="Jete e Shëndetshme">
+          <i class="fa-solid fa-heart-pulse"></i>
+          <h4>Jete e Shëndetshme</h4>
+          <p>Balancë mes trupit, mendjes dhe zakoneve të përditshme.</p>
+          <span class="cat-link">Zbulo më shumë <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+        <a href="horoskopi.html" class="cat-card" id="horoskopi" data-cat="Horoskopi">
+          <i class="fa-solid fa-star"></i>
+          <h4>Horoskopi</h4>
+          <p>Parashikime ditore, javore dhe mujore për të gjitha shenjat.</p>
+          <span class="cat-link">Zbulo më shumë <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Features ===== -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Pse JetoBukur?</span>
+        <h2>Një udhërrëfyes nga specialistë për <span class="grad">jetën tënde</span></h2>
+      </div>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <div class="feat-icon"><i class="fa-solid fa-shield-heart"></i></div>
+          <h4>Bazuar në shkencë</h4>
+          <p>Çdo këshillë verifikohet nga ekipi redaksional për saktësi.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feat-icon"><i class="fa-solid fa-bolt"></i></div>
+          <h4>Receta të shpejta</h4>
+          <p>Gatime të shijshme të gatshme në më pak se 30 minuta.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feat-icon"><i class="fa-solid fa-user-group"></i></div>
+          <h4>Komunitet aktiv</h4>
+          <p>Mbështetje dhe motivim nga mijëra lexues me të njëjtat qëllime.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feat-icon"><i class="fa-solid fa-book-open"></i></div>
+          <h4>Përditësim javor</h4>
+          <p>Artikuj dhe tendenca të reja çdo javë, falas për të gjithë.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Trending posts ===== -->
+  <section class="posts" id="posts">
+    <div class="container">
+      <div class="sec-head row">
+        <div>
+          <span class="eyebrow">Më e reja</span>
+          <h2>Artikuj &amp; receta në <span class="grad">tendencë</span></h2>
+        </div>
+        <a href="#categories" class="btn btn-ghost btn-sm">Shiko të gjitha <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="post-grid" id="postGrid"><!-- rendered by script.js --></div>
+    </div>
+  </section>
+
+  <!-- ===== Newsletter ===== -->
+  <section class="newsletter" id="newsletter">
+    <div class="container nl-wrap">
+      <div class="nl-left">
+        <span class="eyebrow">Na shkruani</span>
+        <h2>Abonohu <span class="grad">falas</span> për këshilla javore</h2>
+        <p>Merr receta, plane ushtrimesh dhe këshilla shëndetësore direkt në emailin tënd.</p>
+      </div>
+      <form class="nl-form" id="nlForm">
+        <input type="email" id="nlEmail" placeholder="email@jote.com" required />
+        <button type="submit" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Abonohu</button>
+        <p class="form-msg" id="nlMsg" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#hero" class="logo"><i class="fa-solid fa-sun"></i> Jeto<span>Bukur</span></a>
+        <p>Këshilla për humbje peshe, ushqim të shëndetshëm dhe receta të shijshme për një jetë më të mirë.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+      <div><h5>Linke të dobishëm</h5><a href="#">Ekipi redaksional</a><a href="#">Kodi i etikës</a><a href="#">Kushtet e përdorimit</a><a href="#">Politika e privatësisë</a></div>
+      <div><h5>Mbështetje</h5><a href="#">Ndihmë</a><a href="#">Kontakt</a><a href="#">Na shkruani</a><a href="#">Reklamoni</a></div>
+      <div><h5>Kompania</h5><a href="#">Rreth nesh</a><a href="#categories">Seksionet</a><a href="#posts">Artikuj</a><a href="horoskopi.html">Horoskopi</a></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 JetoBukur &middot; Të gjitha të drejtat e rezervuara &middot; Reg. Nr. 1234/2026</p>
+      <div class="footer-note"><i class="fa-solid fa-leaf"></i> Jetoni shëndetshëm, jetoni bukur</div>
+    </div>
+  </footer>
+
+  <!-- ===== Floating chat widget ===== -->
+  <button class="chat-toggle" id="chatToggle" aria-label="Hap chat-in">
+    <i class="fa-solid fa-comment-dots"></i>
+  </button>
+
+  <div class="chat-widget" id="chatWidget">
+    <div class="chat-header">
+      <div class="chat-avatar"><i class="fa-solid fa-leaf"></i></div>
+      <div>
+        <h5>Asistenti JetoBukur</h5>
+        <span class="online-dot">● Online — përgjigjet menjëherë</span>
+      </div>
+      <button class="chat-close" id="chatClose" aria-label="Mbyll chat-in"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="chat-body" id="chatBody">
+      <div class="chat-msg bot">Përshëndetje! 👋 Si mund të të ndihmoj? Pyet për receta, ushqim të shëndetshëm ose ushtrime.</div>
+    </div>
+    <form class="chat-input" id="chatForm">
+      <input type="text" id="chatText" placeholder="Shkruaj mesazhin tënd..." autocomplete="off" required />
+      <button type="submit" aria-label="Dërgo"><i class="fa-solid fa-paper-plane"></i></button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
